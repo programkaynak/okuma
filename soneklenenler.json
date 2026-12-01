@@ -1,5 +1,14 @@
 [
     {
+        "id": "20871",
+        "imagesize": "5",
+        "kapak": "https://aktuelstudio2.com/tr2/20871/a (1).webp",
+        "name": "Gratis",
+        "tarih": "30 Kasım-01 Aralık 2026",
+        "url_01": "https://aktuelstudio2.com/tr2/20871/a (1).webp",
+        "market": "Gratis"
+    },
+    {
         "id": "20892",
         "imagesize": "1",
         "kapak": "https://aktuelstudio2.com/tr2/20892/a (1).webp",
@@ -258,15 +267,6 @@
         "name": "A101",
         "tarih": "28 Kasım-04 Aralık 2026 (Haftanın Yıldızları)",
         "url_01": "https://aktuelstudio2.com/tr/173256/1a.jpg",
-        "market": "A101"
-    },
-    {
-        "id": "173220",
-        "imagesize": "4",
-        "kapak": "https://aktuelstudio2.com/tr/173220/1a.jpg",
-        "name": "A101",
-        "tarih": "28 Kasım-04 Aralık 2026",
-        "url_01": "https://aktuelstudio2.com/tr/173220/1a.jpg",
         "market": "A101"
     }
 ]
