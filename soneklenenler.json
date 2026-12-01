@@ -1,5 +1,14 @@
 [
     {
+        "id": "20877",
+        "imagesize": "1",
+        "kapak": "https://aktuelstudio2.com/tr2/20877/a (1).png",
+        "name": "EnglishHome",
+        "tarih": "Aralık 2026\nenglishhome.com",
+        "url_01": "https://aktuelstudio2.com/tr2/20877/a (1).png",
+        "market": "EnglishHome"
+    },
+    {
         "id": "20871",
         "imagesize": "5",
         "kapak": "https://aktuelstudio2.com/tr2/20871/a (1).webp",
@@ -259,14 +268,5 @@
         "tarih": "28 Kasım-04 Aralık 2026 (Detaylı Ürünler)",
         "url_01": "https://aktuelstudio2.com/tr/173230/1a.jpg",
         "market": "BİM"
-    },
-    {
-        "id": "173256",
-        "imagesize": "38",
-        "kapak": "https://aktuelstudio2.com/tr/173256/1a.jpg",
-        "name": "A101",
-        "tarih": "28 Kasım-04 Aralık 2026 (Haftanın Yıldızları)",
-        "url_01": "https://aktuelstudio2.com/tr/173256/1a.jpg",
-        "market": "A101"
     }
 ]
