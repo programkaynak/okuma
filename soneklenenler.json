@@ -1,5 +1,14 @@
 [
     {
+        "id": "20884",
+        "imagesize": "1",
+        "kapak": "https://aktuelstudio2.com/tr2/20884/a (1).jpg",
+        "name": "EnglishHome",
+        "tarih": "Aralık 2026\nenglishhome.com",
+        "url_01": "https://aktuelstudio2.com/tr2/20884/a (1).jpg",
+        "market": "EnglishHome"
+    },
+    {
         "id": "20883",
         "imagesize": "1",
         "kapak": "https://aktuelstudio2.com/tr2/20883/a (1).webp",
@@ -259,14 +268,5 @@
         "tarih": "27-29 Kasım 2026",
         "url_01": "https://aktuelstudio2.com/tr2/20859/a (1).webp",
         "market": "Hakmar"
-    },
-    {
-        "id": "20856",
-        "imagesize": "5",
-        "kapak": "https://aktuelstudio2.com/tr2/20856/a (1).webp",
-        "name": "Onur",
-        "tarih": "27-29 Kasım 2026",
-        "url_01": "https://aktuelstudio2.com/tr2/20856/a (1).webp",
-        "market": "Onur"
     }
 ]
