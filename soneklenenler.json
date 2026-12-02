@@ -1,5 +1,14 @@
 [
     {
+        "id": "20908",
+        "imagesize": "2",
+        "kapak": "https://aktuelstudio2.com/tr2/20908/a (1).webp",
+        "name": "Bizim",
+        "tarih": "02-15 Aralık 2026",
+        "url_01": "https://aktuelstudio2.com/tr2/20908/a (1).webp",
+        "market": "Bizim"
+    },
+    {
         "id": "20915",
         "imagesize": "49",
         "kapak": "https://aktuelstudio2.com/tr2/20915/a (1).webp",
@@ -258,15 +267,6 @@
         "name": "ŞOK",
         "tarih": "02-08 Aralık 2026                                                   (Win Kampanya)",
         "url_01": "https://aktuelstudio2.com/tr/173271/1a.jpg",
-        "market": "ŞOK"
-    },
-    {
-        "id": "173270",
-        "imagesize": "4",
-        "kapak": "https://aktuelstudio2.com/tr/173270/1a.jpg",
-        "name": "ŞOK",
-        "tarih": "01-31 Aralık 2026                                                   (Geçen Yılın Fiyatları)",
-        "url_01": "https://aktuelstudio2.com/tr/173270/1a.jpg",
         "market": "ŞOK"
     }
 ]
