@@ -1,5 +1,14 @@
 [
     {
+        "id": "20919",
+        "imagesize": "1",
+        "kapak": "https://aktuelstudio2.com/tr2/20919/a (1).webp",
+        "name": "HappyCenter",
+        "tarih": "02 Aralık 2026 Tarihine Özel",
+        "url_01": "https://aktuelstudio2.com/tr2/20919/a (1).webp",
+        "market": "HappyCenter"
+    },
+    {
         "id": "20918",
         "imagesize": "5",
         "kapak": "https://aktuelstudio2.com/tr2/20918/a (1).webp",
@@ -259,14 +268,5 @@
         "tarih": "01-14 Aralık 2026",
         "url_01": "https://aktuelstudio2.com/tr2/20895/a (1).webp",
         "market": "Hakmar"
-    },
-    {
-        "id": "20894",
-        "imagesize": "2",
-        "kapak": "https://aktuelstudio2.com/tr2/20894/a (1).webp",
-        "name": "Kooperatif",
-        "tarih": "01-07 Aralık 2026",
-        "url_01": "https://aktuelstudio2.com/tr2/20894/a (1).webp",
-        "market": "Kooperatif"
     }
 ]
