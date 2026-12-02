@@ -1,5 +1,14 @@
 [
     {
+        "id": "20901",
+        "imagesize": "1",
+        "kapak": "https://aktuelstudio2.com/tr2/20901/a (1).webp",
+        "name": "Vatan",
+        "tarih": "30 Kasım-06 Aralık 2026",
+        "url_01": "https://aktuelstudio2.com/tr2/20901/a (1).webp",
+        "market": "Vatan"
+    },
+    {
         "id": "20900",
         "imagesize": "29",
         "kapak": "https://aktuelstudio2.com/tr2/20900/a (1).webp",
@@ -259,14 +268,5 @@
         "tarih": "30 Kasım-01 Aralık 2026",
         "url_01": "https://aktuelstudio2.com/tr2/20871/a (1).webp",
         "market": "Gratis"
-    },
-    {
-        "id": "20892",
-        "imagesize": "1",
-        "kapak": "https://aktuelstudio2.com/tr2/20892/a (1).webp",
-        "name": "Seyhanlar",
-        "tarih": "30 Kasım-06 Aralık 2026",
-        "url_01": "https://aktuelstudio2.com/tr2/20892/a (1).webp",
-        "market": "Seyhanlar"
     }
 ]
