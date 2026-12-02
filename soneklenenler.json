@@ -1,5 +1,14 @@
 [
     {
+        "id": "20907",
+        "imagesize": "1",
+        "kapak": "https://aktuelstudio2.com/tr2/20907/a (1).webp",
+        "name": "EnglishHome",
+        "tarih": "Aralık 2026\nenglishhome.com",
+        "url_01": "https://aktuelstudio2.com/tr2/20907/a (1).webp",
+        "market": "EnglishHome"
+    },
+    {
         "id": "20902",
         "imagesize": "5",
         "kapak": "https://aktuelstudio2.com/tr2/20902/a (1).webp",
@@ -258,15 +267,6 @@
         "name": "EnglishHome",
         "tarih": "Aralık 2026\nenglishhome.com",
         "url_01": "https://aktuelstudio2.com/tr2/20878/a (1).webp",
-        "market": "EnglishHome"
-    },
-    {
-        "id": "20877",
-        "imagesize": "1",
-        "kapak": "https://aktuelstudio2.com/tr2/20877/a (1).png",
-        "name": "EnglishHome",
-        "tarih": "Aralık 2026\nenglishhome.com",
-        "url_01": "https://aktuelstudio2.com/tr2/20877/a (1).png",
         "market": "EnglishHome"
     }
 ]
