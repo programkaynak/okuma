@@ -1,5 +1,14 @@
 [
     {
+        "id": "20915",
+        "imagesize": "49",
+        "kapak": "https://aktuelstudio2.com/tr2/20915/a (1).webp",
+        "name": "Metro",
+        "tarih": "01-31 Aralık 2026",
+        "url_01": "https://aktuelstudio2.com/tr2/20915/a (1).webp",
+        "market": "Metro"
+    },
+    {
         "id": "20914",
         "imagesize": "2",
         "kapak": "https://aktuelstudio2.com/tr2/20914/a (1).webp",
@@ -258,15 +267,6 @@
         "name": "ŞOK",
         "tarih": "01-31 Aralık 2026                                                   (Geçen Yılın Fiyatları)",
         "url_01": "https://aktuelstudio2.com/tr/173270/1a.jpg",
-        "market": "ŞOK"
-    },
-    {
-        "id": "173264",
-        "imagesize": "5",
-        "kapak": "https://aktuelstudio2.com/tr/173264/1a.jpg",
-        "name": "ŞOK",
-        "tarih": "01-07 Aralık 2026                                                   (İste Gelsin)",
-        "url_01": "https://aktuelstudio2.com/tr/173264/1a.jpg",
         "market": "ŞOK"
     }
 ]
