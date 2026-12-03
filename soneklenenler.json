@@ -1,5 +1,14 @@
 [
     {
+        "id": "173284",
+        "imagesize": "8",
+        "kapak": "https://aktuelstudio2.com/tr/173284/1a.jpg",
+        "name": "A101",
+        "tarih": "03-09 Aralık 2026                                                  (Online Özel)",
+        "url_01": "https://aktuelstudio2.com/tr/173284/1a.jpg",
+        "market": "A101"
+    },
+    {
         "id": "173283",
         "imagesize": "1",
         "kapak": "https://aktuelstudio2.com/tr/173283/1a.jpg",
@@ -258,15 +267,6 @@
         "name": "EnglishHome",
         "tarih": "Aralık 2026\nenglishhome.com",
         "url_01": "https://aktuelstudio2.com/tr2/20880/a (1).webp",
-        "market": "EnglishHome"
-    },
-    {
-        "id": "20879",
-        "imagesize": "1",
-        "kapak": "https://aktuelstudio2.com/tr2/20879/a (1).webp",
-        "name": "EnglishHome",
-        "tarih": "Aralık 2026\nenglishhome.com",
-        "url_01": "https://aktuelstudio2.com/tr2/20879/a (1).webp",
         "market": "EnglishHome"
     }
 ]
