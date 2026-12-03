@@ -1,5 +1,14 @@
 [
     {
+        "id": "20949",
+        "imagesize": "69",
+        "kapak": "https://aktuelstudio2.com/tr2/20949/a (1).webp",
+        "name": "Migros",
+        "tarih": "05-21 Aralık 2026",
+        "url_01": "https://aktuelstudio2.com/tr2/20949/a (1).webp",
+        "market": "Migros"
+    },
+    {
         "id": "20948",
         "imagesize": "115",
         "kapak": "https://aktuelstudio2.com/tr2/20948/a (1).webp",
@@ -259,14 +268,5 @@
         "tarih": "01-31 Aralık 2026",
         "url_01": "https://aktuelstudio2.com/tr/173276/1a.jpg",
         "market": "ŞOK"
-    },
-    {
-        "id": "173282",
-        "imagesize": "125",
-        "kapak": "https://aktuelstudio2.com/tr/173282/1a.jpg",
-        "name": "A101",
-        "tarih": "03-09 Aralık 2026                                                 (Detaylı Ürünler)",
-        "url_01": "https://aktuelstudio2.com/tr/173282/1a.jpg",
-        "market": "A101"
     }
 ]
