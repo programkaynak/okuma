@@ -1,5 +1,14 @@
 [
     {
+        "id": "20930",
+        "imagesize": "26",
+        "kapak": "https://aktuelstudio2.com/tr2/20930/a (1).webp",
+        "name": "Çetinkaya",
+        "tarih": "01-14 Aralık 2026",
+        "url_01": "https://aktuelstudio2.com/tr2/20930/a (1).webp",
+        "market": "Çetinkaya"
+    },
+    {
         "id": "20933",
         "imagesize": "17",
         "kapak": "https://aktuelstudio2.com/tr2/20933/a (1).webp",
@@ -258,15 +267,6 @@
         "name": "A101",
         "tarih": "02-15 Aralık 2026",
         "url_01": "https://aktuelstudio2.com/tr/173279/1a.jpg",
-        "market": "A101"
-    },
-    {
-        "id": "173278",
-        "imagesize": "2",
-        "kapak": "https://aktuelstudio2.com/tr/173278/1a.jpg",
-        "name": "A101",
-        "tarih": "02-11 Aralık 2026",
-        "url_01": "https://aktuelstudio2.com/tr/173278/1a.jpg",
         "market": "A101"
     }
 ]
