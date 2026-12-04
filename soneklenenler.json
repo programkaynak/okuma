@@ -1,5 +1,14 @@
 [
     {
+        "id": "20966",
+        "imagesize": "2",
+        "kapak": "https://aktuelstudio2.com/tr2/20966/a (1).webp",
+        "name": "Çağri",
+        "tarih": "03-06 Aralık 2026",
+        "url_01": "https://aktuelstudio2.com/tr2/20966/a (1).webp",
+        "market": "Çağri"
+    },
+    {
         "id": "20969",
         "imagesize": "4",
         "kapak": "https://aktuelstudio2.com/tr2/20969/a (1).webp",
@@ -258,15 +267,6 @@
         "name": "Migros",
         "tarih": "05-21 Aralık 2026",
         "url_01": "https://aktuelstudio2.com/tr2/20949/a (1).webp",
-        "market": "Migros"
-    },
-    {
-        "id": "20948",
-        "imagesize": "115",
-        "kapak": "https://aktuelstudio2.com/tr2/20948/a (1).webp",
-        "name": "Migros",
-        "tarih": "05-21 Aralık 2026",
-        "url_01": "https://aktuelstudio2.com/tr2/20948/a (1).webp",
         "market": "Migros"
     }
 ]
