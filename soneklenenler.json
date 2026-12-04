@@ -1,5 +1,14 @@
 [
     {
+        "id": "20965",
+        "imagesize": "1",
+        "kapak": "https://aktuelstudio2.com/tr2/20965/a (1).webp",
+        "name": "Kooperatif",
+        "tarih": "04-04 Aralık 2026",
+        "url_01": "https://aktuelstudio2.com/tr2/20965/a (1).webp",
+        "market": "Kooperatif"
+    },
+    {
         "id": "20968",
         "imagesize": "11",
         "kapak": "https://aktuelstudio2.com/tr2/20968/a (1).webp",
@@ -259,14 +268,5 @@
         "tarih": "05-21 Aralık 2026",
         "url_01": "https://aktuelstudio2.com/tr2/20946/a (1).webp",
         "market": "Migros"
-    },
-    {
-        "id": "20930",
-        "imagesize": "26",
-        "kapak": "https://aktuelstudio2.com/tr2/20930/a (1).webp",
-        "name": "Çetinkaya",
-        "tarih": "01-14 Aralık 2026",
-        "url_01": "https://aktuelstudio2.com/tr2/20930/a (1).webp",
-        "market": "Çetinkaya"
     }
 ]
