@@ -1,5 +1,14 @@
 [
     {
+        "id": "21014",
+        "imagesize": "1",
+        "kapak": "https://aktuelstudio2.com/tr2/21014/a (1).webp",
+        "name": "Seyhanlar",
+        "tarih": "07-13 Aralık 2026",
+        "url_01": "https://aktuelstudio2.com/tr2/21014/a (1).webp",
+        "market": "Seyhanlar"
+    },
+    {
         "id": "21018",
         "imagesize": "2",
         "kapak": "https://aktuelstudio2.com/tr2/21018/a (1).webp",
@@ -259,14 +268,5 @@
         "tarih": "05-31 Aralık 2026",
         "url_01": "https://aktuelstudio2.com/tr/173330/1a.jpg",
         "market": "ŞOK"
-    },
-    {
-        "id": "173356",
-        "imagesize": "60",
-        "kapak": "https://aktuelstudio2.com/tr/173356/1a.jpg",
-        "name": "A101",
-        "tarih": "05-11 Aralık 2026                                                  (Haftanın Yıldızları)",
-        "url_01": "https://aktuelstudio2.com/tr/173356/1a.jpg",
-        "market": "A101"
     }
 ]
