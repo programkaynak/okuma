@@ -1,5 +1,14 @@
 [
     {
+        "id": "21024",
+        "imagesize": "1",
+        "kapak": "https://aktuelstudio2.com/tr2/21024/a (1).webp",
+        "name": "Onur",
+        "tarih": "08-14 Aralık 2026",
+        "url_01": "https://aktuelstudio2.com/tr2/21024/a (1).webp",
+        "market": "Onur"
+    },
+    {
         "id": "21022",
         "imagesize": "6",
         "kapak": "https://aktuelstudio2.com/tr2/21022/a (1).webp",
@@ -259,14 +268,5 @@
         "tarih": "04-06 Aralık 2026",
         "url_01": "https://aktuelstudio2.com/tr2/20988/a (1).webp",
         "market": "Hakmar"
-    },
-    {
-        "id": "20978",
-        "imagesize": "2",
-        "kapak": "https://aktuelstudio2.com/tr2/20978/a (1).webp",
-        "name": "Bizim",
-        "tarih": "05-08 Aralık 2026",
-        "url_01": "https://aktuelstudio2.com/tr2/20978/a (1).webp",
-        "market": "Bizim"
     }
 ]
