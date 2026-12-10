@@ -1,5 +1,14 @@
 [
     {
+        "id": "21048",
+        "imagesize": "3",
+        "kapak": "https://aktuelstudio2.com/tr2/21048/a (1).webp",
+        "name": "Çağri",
+        "tarih": "04 Aralık-03 Ocak 2026",
+        "url_01": "https://aktuelstudio2.com/tr2/21048/a (1).webp",
+        "market": "Çağri"
+    },
+    {
         "id": "21047",
         "imagesize": "4",
         "kapak": "https://aktuelstudio2.com/tr2/21047/a (1).webp",
@@ -258,15 +267,6 @@
         "name": "Carrefoursa",
         "tarih": "08-14 Aralık 2026",
         "url_01": "https://aktuelstudio2.com/tr2/21032/a (1).webp",
-        "market": "Carrefoursa"
-    },
-    {
-        "id": "21031",
-        "imagesize": "1",
-        "kapak": "https://aktuelstudio2.com/tr2/21031/a (1).webp",
-        "name": "Carrefoursa",
-        "tarih": "08-14 Aralık 2026",
-        "url_01": "https://aktuelstudio2.com/tr2/21031/a (1).webp",
         "market": "Carrefoursa"
     }
 ]
