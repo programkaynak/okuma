@@ -1,5 +1,14 @@
 [
     {
+        "id": "21051",
+        "imagesize": "1",
+        "kapak": "https://aktuelstudio2.com/tr2/21051/a (1).webp",
+        "name": "HappyCenter",
+        "tarih": "09-21 Aralık 2026",
+        "url_01": "https://aktuelstudio2.com/tr2/21051/a (1).webp",
+        "market": "HappyCenter"
+    },
+    {
         "id": "21052",
         "imagesize": "2",
         "kapak": "https://aktuelstudio2.com/tr2/21052/a (1).webp",
@@ -259,14 +268,5 @@
         "tarih": "08-14 Aralık 2026",
         "url_01": "https://aktuelstudio2.com/tr2/21029/a (1).webp",
         "market": "Carrefoursa"
-    },
-    {
-        "id": "21009",
-        "imagesize": "1",
-        "kapak": "https://aktuelstudio2.com/tr2/21009/a (1).jpg",
-        "name": "EnglishHome",
-        "tarih": "Aralık 2026\nenglishhome.com",
-        "url_01": "https://aktuelstudio2.com/tr2/21009/a (1).jpg",
-        "market": "EnglishHome"
     }
 ]
