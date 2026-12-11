@@ -1,5 +1,14 @@
 [
     {
+        "id": "21064",
+        "imagesize": "1",
+        "kapak": "https://aktuelstudio2.com/tr2/21064/a (1).webp",
+        "name": "HappyCenter",
+        "tarih": "11-13 Aralık 2026",
+        "url_01": "https://aktuelstudio2.com/tr2/21064/a (1).webp",
+        "market": "HappyCenter"
+    },
+    {
         "id": "21065",
         "imagesize": "1",
         "kapak": "https://aktuelstudio2.com/tr2/21065/a (1).webp",
@@ -258,15 +267,6 @@
         "name": "A101",
         "tarih": "10-16 Aralık 2026                                                  (Online Özel)",
         "url_01": "https://aktuelstudio2.com/tr/173385/1a.jpg",
-        "market": "A101"
-    },
-    {
-        "id": "173384",
-        "imagesize": "1",
-        "kapak": "https://aktuelstudio2.com/tr/173384/1a.jpg",
-        "name": "A101",
-        "tarih": "10-16 Aralık 2026",
-        "url_01": "https://aktuelstudio2.com/tr/173384/1a.jpg",
         "market": "A101"
     }
 ]
