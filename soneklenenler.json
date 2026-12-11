@@ -1,5 +1,14 @@
 [
     {
+        "id": "21055",
+        "imagesize": "1",
+        "kapak": "https://aktuelstudio2.com/tr2/21055/a (1).webp",
+        "name": "Vatan",
+        "tarih": "08-14 Aralık 2026",
+        "url_01": "https://aktuelstudio2.com/tr2/21055/a (1).webp",
+        "market": "Vatan"
+    },
+    {
         "id": "21062",
         "imagesize": "16",
         "kapak": "https://aktuelstudio2.com/tr2/21062/a (1).webp",
@@ -259,14 +268,5 @@
         "tarih": "11-17 Aralık 2026                                                  (Detaylı Ürünler)",
         "url_01": "https://aktuelstudio2.com/tr/173390/1a.jpg",
         "market": "BİM"
-    },
-    {
-        "id": "173386",
-        "imagesize": "22",
-        "kapak": "https://aktuelstudio2.com/tr/173386/1a.jpg",
-        "name": "A101",
-        "tarih": "10-13 Aralık 2026                                                 (Detaylı Ürünler)",
-        "url_01": "https://aktuelstudio2.com/tr/173386/1a.jpg",
-        "market": "A101"
     }
 ]
