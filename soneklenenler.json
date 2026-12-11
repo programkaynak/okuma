@@ -1,5 +1,14 @@
 [
     {
+        "id": "173450",
+        "imagesize": "2",
+        "kapak": "https://aktuelstudio2.com/tr/173450/1a.jpg",
+        "name": "ŞOK",
+        "tarih": "12-15 Aralık 2026                                                   (İste Gelsin)",
+        "url_01": "https://aktuelstudio2.com/tr/173450/1a.jpg",
+        "market": "ŞOK"
+    },
+    {
         "id": "173405",
         "imagesize": "4",
         "kapak": "https://aktuelstudio2.com/tr/173405/1a.jpg",
@@ -258,15 +267,6 @@
         "name": "Çağri",
         "tarih": "30 Kasım 2026-20 Aralık 2027",
         "url_01": "https://aktuelstudio2.com/tr2/21028/a (1).webp",
-        "market": "Çağri"
-    },
-    {
-        "id": "21027",
-        "imagesize": "2",
-        "kapak": "https://aktuelstudio2.com/tr2/21027/a (1).webp",
-        "name": "Çağri",
-        "tarih": "05 Aralık 2026-03 Ocak 2027",
-        "url_01": "https://aktuelstudio2.com/tr2/21027/a (1).webp",
         "market": "Çağri"
     }
 ]
