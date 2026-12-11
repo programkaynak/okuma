@@ -1,5 +1,14 @@
 [
     {
+        "id": "173420",
+        "imagesize": "2",
+        "kapak": "https://aktuelstudio2.com/tr/173420/1a.jpg",
+        "name": "A101",
+        "tarih": "12-18 Aralık 2026                                                  (Artı Kampanya)",
+        "url_01": "https://aktuelstudio2.com/tr/173420/1a.jpg",
+        "market": "A101"
+    },
+    {
         "id": "173410",
         "imagesize": "12",
         "kapak": "https://aktuelstudio2.com/tr/173410/1a.jpg",
@@ -259,14 +268,5 @@
         "tarih": "10-31 Aralık 2026",
         "url_01": "https://aktuelstudio2.com/tr2/21046/a (1).webp",
         "market": "Kooperatif"
-    },
-    {
-        "id": "21050",
-        "imagesize": "5",
-        "kapak": "https://aktuelstudio2.com/tr2/21050/a (1).webp",
-        "name": "Carrefoursa",
-        "tarih": "09-15 Aralık 2026",
-        "url_01": "https://aktuelstudio2.com/tr2/21050/a (1).webp",
-        "market": "Carrefoursa"
     }
 ]
