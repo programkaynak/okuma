@@ -1,5 +1,14 @@
 [
     {
+        "id": "21077",
+        "imagesize": "1",
+        "kapak": "https://aktuelstudio2.com/tr2/21077/a (1).webp",
+        "name": "Kooperatif",
+        "tarih": "12-14 Aralık 2026",
+        "url_01": "https://aktuelstudio2.com/tr2/21077/a (1).webp",
+        "market": "Kooperatif"
+    },
+    {
         "id": "173425",
         "imagesize": "4",
         "kapak": "https://aktuelstudio2.com/tr/173425/1a.jpg",
@@ -258,15 +267,6 @@
         "name": "BİM",
         "tarih": "18-24 Aralık 2026",
         "url_01": "https://aktuelstudio2.com/tr/173405/1a.jpg",
-        "market": "BİM"
-    },
-    {
-        "id": "173400",
-        "imagesize": "27",
-        "kapak": "https://aktuelstudio2.com/tr/173400/1a.jpg",
-        "name": "BİM",
-        "tarih": "11-14 Aralık 2026                                                  (Detaylı Ürünler)",
-        "url_01": "https://aktuelstudio2.com/tr/173400/1a.jpg",
         "market": "BİM"
     }
 ]
