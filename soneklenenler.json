@@ -1,5 +1,14 @@
 [
     {
+        "id": "173464",
+        "imagesize": "1",
+        "kapak": "https://aktuelstudio2.com/tr/173464/1a.jpg",
+        "name": "BİM",
+        "tarih": "2026 Favori Ürünler",
+        "url_01": "https://aktuelstudio2.com/tr/173464/1a.jpg",
+        "market": "BİM"
+    },
+    {
         "id": "173463",
         "imagesize": "3",
         "kapak": "https://aktuelstudio2.com/tr/173463/1a.jpg",
@@ -259,14 +268,5 @@
         "tarih": "Aralık 2026\nenglishhome.com",
         "url_01": "https://aktuelstudio2.com/tr2/21056/a (1).jpg",
         "market": "EnglishHome"
-    },
-    {
-        "id": "21055",
-        "imagesize": "1",
-        "kapak": "https://aktuelstudio2.com/tr2/21055/a (1).webp",
-        "name": "Vatan",
-        "tarih": "08-14 Aralık 2026",
-        "url_01": "https://aktuelstudio2.com/tr2/21055/a (1).webp",
-        "market": "Vatan"
     }
 ]
