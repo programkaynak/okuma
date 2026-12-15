@@ -1,5 +1,14 @@
 [
     {
+        "id": "173466",
+        "imagesize": "1",
+        "kapak": "https://aktuelstudio2.com/tr/173466/1a.jpg",
+        "name": "ŞOK",
+        "tarih": "15-18 Aralık 2026                                                   (İste Gelsin)",
+        "url_01": "https://aktuelstudio2.com/tr/173466/1a.jpg",
+        "market": "ŞOK"
+    },
+    {
         "id": "173469",
         "imagesize": "20",
         "kapak": "https://aktuelstudio2.com/tr/173469/1a.jpg",
@@ -258,15 +267,6 @@
         "name": "A101",
         "tarih": "12-18 Aralık 2026                                                  (Haftanın Yıldızları)",
         "url_01": "https://aktuelstudio2.com/tr/173456/1a.jpg",
-        "market": "A101"
-    },
-    {
-        "id": "173416",
-        "imagesize": "3",
-        "kapak": "https://aktuelstudio2.com/tr/173416/1a.jpg",
-        "name": "A101",
-        "tarih": "12-18 Aralık 2026",
-        "url_01": "https://aktuelstudio2.com/tr/173416/1a.jpg",
         "market": "A101"
     }
 ]
