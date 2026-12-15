@@ -1,5 +1,14 @@
 [
     {
+        "id": "173467",
+        "imagesize": "1",
+        "kapak": "https://aktuelstudio2.com/tr/173467/1a.jpg",
+        "name": "ŞOK",
+        "tarih": "16-22 Aralık 2026                                                   (Win Kampanya)",
+        "url_01": "https://aktuelstudio2.com/tr/173467/1a.jpg",
+        "market": "ŞOK"
+    },
+    {
         "id": "173466",
         "imagesize": "1",
         "kapak": "https://aktuelstudio2.com/tr/173466/1a.jpg",
@@ -259,14 +268,5 @@
         "tarih": "11 Aralık-07 Ocak",
         "url_01": "https://aktuelstudio2.com/tr/173430/1a.jpg",
         "market": "BİM"
-    },
-    {
-        "id": "173456",
-        "imagesize": "41",
-        "kapak": "https://aktuelstudio2.com/tr/173456/1a.jpg",
-        "name": "A101",
-        "tarih": "12-18 Aralık 2026                                                  (Haftanın Yıldızları)",
-        "url_01": "https://aktuelstudio2.com/tr/173456/1a.jpg",
-        "market": "A101"
     }
 ]
