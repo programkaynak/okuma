@@ -1,5 +1,14 @@
 [
     {
+        "id": "21127",
+        "imagesize": "1",
+        "kapak": "https://aktuelstudio2.com/tr2/21127/a (1).webp",
+        "name": "Onur",
+        "tarih": "15-21 Aralık 2026",
+        "url_01": "https://aktuelstudio2.com/tr2/21127/a (1).webp",
+        "market": "Onur"
+    },
+    {
         "id": "21123",
         "imagesize": "8",
         "kapak": "https://aktuelstudio2.com/tr2/21123/a (1).webp",
@@ -259,14 +268,5 @@
         "tarih": "12-12 Aralık 2026",
         "url_01": "https://aktuelstudio2.com/tr2/21079/a (1).webp",
         "market": "Çağri"
-    },
-    {
-        "id": "21075",
-        "imagesize": "4",
-        "kapak": "https://aktuelstudio2.com/tr2/21075/a (1).webp",
-        "name": "Seyhanlar",
-        "tarih": "11-13 Aralık 2026",
-        "url_01": "https://aktuelstudio2.com/tr2/21075/a (1).webp",
-        "market": "Seyhanlar"
     }
 ]
