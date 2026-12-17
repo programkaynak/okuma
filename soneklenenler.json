@@ -1,5 +1,14 @@
 [
     {
+        "id": "21141",
+        "imagesize": "4",
+        "kapak": "https://aktuelstudio2.com/tr2/21141/a (1).webp",
+        "name": "Gratis",
+        "tarih": "07-30 Aralık 2026",
+        "url_01": "https://aktuelstudio2.com/tr2/21141/a (1).webp",
+        "market": "Gratis"
+    },
+    {
         "id": "21140",
         "imagesize": "4",
         "kapak": "https://aktuelstudio2.com/tr2/21140/a (1).webp",
@@ -259,14 +268,5 @@
         "tarih": "15-31 Aralık 2026",
         "url_01": "https://aktuelstudio2.com/tr2/21117/a (1).webp",
         "market": "Hakmar"
-    },
-    {
-        "id": "21116",
-        "imagesize": "2",
-        "kapak": "https://aktuelstudio2.com/tr2/21116/a (1).webp",
-        "name": "Metro",
-        "tarih": "14-21 Aralık 2026",
-        "url_01": "https://aktuelstudio2.com/tr2/21116/a (1).webp",
-        "market": "Metro"
     }
 ]
