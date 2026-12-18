@@ -1,5 +1,14 @@
 [
     {
+        "id": "173501",
+        "imagesize": "1",
+        "kapak": "https://aktuelstudio2.com/tr/173501/1a.jpg",
+        "name": "ŞOK",
+        "tarih": "18-31 Aralık 2026                                                   (İste Gelsin)",
+        "url_01": "https://aktuelstudio2.com/tr/173501/1a.jpg",
+        "market": "ŞOK"
+    },
+    {
         "id": "173500",
         "imagesize": "1",
         "kapak": "https://aktuelstudio2.com/tr/173500/1a.jpg",
@@ -259,14 +268,5 @@
         "tarih": "16 Aralık-05 Ocak 2026",
         "url_01": "https://aktuelstudio2.com/tr2/21123/a (1).webp",
         "market": "Bizim"
-    },
-    {
-        "id": "21132",
-        "imagesize": "21",
-        "kapak": "https://aktuelstudio2.com/tr2/21132/a (1).webp",
-        "name": "Metro",
-        "tarih": "15-25 Aralık 2026",
-        "url_01": "https://aktuelstudio2.com/tr2/21132/a (1).webp",
-        "market": "Metro"
     }
 ]
