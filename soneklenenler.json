@@ -1,5 +1,14 @@
 [
     {
+        "id": "21151",
+        "imagesize": "31",
+        "kapak": "https://aktuelstudio2.com/tr2/21151/a (1).webp",
+        "name": "Çetinkaya",
+        "tarih": "15-31 Aralık 2026",
+        "url_01": "https://aktuelstudio2.com/tr2/21151/a (1).webp",
+        "market": "Çetinkaya"
+    },
+    {
         "id": "21150",
         "imagesize": "1",
         "kapak": "https://aktuelstudio2.com/tr2/21150/a (1).webp",
@@ -259,14 +268,5 @@
         "tarih": "15-28 Aralık 2026",
         "url_01": "https://aktuelstudio2.com/tr2/21135/a (1).webp",
         "market": "Hakmar"
-    },
-    {
-        "id": "21129",
-        "imagesize": "17",
-        "kapak": "https://aktuelstudio2.com/tr2/21129/a (1).webp",
-        "name": "Onur",
-        "tarih": "15 Aralık 2026-03 Ocak 2027",
-        "url_01": "https://aktuelstudio2.com/tr2/21129/a (1).webp",
-        "market": "Onur"
     }
 ]
