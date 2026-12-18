@@ -1,5 +1,14 @@
 [
     {
+        "id": "21169",
+        "imagesize": "4",
+        "kapak": "https://aktuelstudio2.com/tr2/21169/a (1).webp",
+        "name": "Onur",
+        "tarih": "17-23 Aralık 2026",
+        "url_01": "https://aktuelstudio2.com/tr2/21169/a (1).webp",
+        "market": "Onur"
+    },
+    {
         "id": "21174",
         "imagesize": "10",
         "kapak": "https://aktuelstudio2.com/tr2/21174/a (1).webp",
@@ -258,15 +267,6 @@
         "name": "A101",
         "tarih": "17-23 Aralık 2026                                                  (Online Özel)",
         "url_01": "https://aktuelstudio2.com/tr/173486/1a.jpg",
-        "market": "A101"
-    },
-    {
-        "id": "173485",
-        "imagesize": "1",
-        "kapak": "https://aktuelstudio2.com/tr/173485/1a.jpg",
-        "name": "A101",
-        "tarih": "17-23 Aralık 2026",
-        "url_01": "https://aktuelstudio2.com/tr/173485/1a.jpg",
         "market": "A101"
     }
 ]
