@@ -1,5 +1,14 @@
 [
     {
+        "id": "173551",
+        "imagesize": "2",
+        "kapak": "https://aktuelstudio2.com/tr/173551/1a.jpg",
+        "name": "ŞOK",
+        "tarih": "19-22 Aralık 2026",
+        "url_01": "https://aktuelstudio2.com/tr/173551/1a.jpg",
+        "market": "ŞOK"
+    },
+    {
         "id": "173550",
         "imagesize": "1",
         "kapak": "https://aktuelstudio2.com/tr/173550/1a.jpg",
@@ -258,15 +267,6 @@
         "name": "Onur",
         "tarih": "15 Aralık 2026-03 Ocak 2027",
         "url_01": "https://aktuelstudio2.com/tr2/21128/a (1).webp",
-        "market": "Onur"
-    },
-    {
-        "id": "21127",
-        "imagesize": "1",
-        "kapak": "https://aktuelstudio2.com/tr2/21127/a (1).webp",
-        "name": "Onur",
-        "tarih": "15-21 Aralık 2026",
-        "url_01": "https://aktuelstudio2.com/tr2/21127/a (1).webp",
         "market": "Onur"
     }
 ]
