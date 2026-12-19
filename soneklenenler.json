@@ -1,5 +1,14 @@
 [
     {
+        "id": "21193",
+        "imagesize": "5",
+        "kapak": "https://aktuelstudio2.com/tr2/21193/a (1).webp",
+        "name": "Carrefoursa",
+        "tarih": "16-22 Aralık 2026",
+        "url_01": "https://aktuelstudio2.com/tr2/21193/a (1).webp",
+        "market": "Carrefoursa"
+    },
+    {
         "id": "173530",
         "imagesize": "1",
         "kapak": "https://aktuelstudio2.com/tr/173530/1a.jpg",
@@ -258,15 +267,6 @@
         "name": "Çetinkaya",
         "tarih": "15-31 Aralık 2026",
         "url_01": "https://aktuelstudio2.com/tr2/21151/a (1).webp",
-        "market": "Çetinkaya"
-    },
-    {
-        "id": "21150",
-        "imagesize": "1",
-        "kapak": "https://aktuelstudio2.com/tr2/21150/a (1).webp",
-        "name": "Çetinkaya",
-        "tarih": "17-20 Aralık 2026",
-        "url_01": "https://aktuelstudio2.com/tr2/21150/a (1).webp",
         "market": "Çetinkaya"
     }
 ]
