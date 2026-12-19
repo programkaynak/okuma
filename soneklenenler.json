@@ -1,5 +1,14 @@
 [
     {
+        "id": "173520",
+        "imagesize": "1",
+        "kapak": "https://aktuelstudio2.com/tr/173520/1a.jpg",
+        "name": "A101",
+        "tarih": "19 Aralık-01 Ocak",
+        "url_01": "https://aktuelstudio2.com/tr/173520/1a.jpg",
+        "market": "A101"
+    },
+    {
         "id": "173519",
         "imagesize": "6",
         "kapak": "https://aktuelstudio2.com/tr/173519/1a.jpg",
@@ -258,15 +267,6 @@
         "name": "Gratis",
         "tarih": "07-30 Aralık 2026",
         "url_01": "https://aktuelstudio2.com/tr2/21141/a (1).webp",
-        "market": "Gratis"
-    },
-    {
-        "id": "21140",
-        "imagesize": "4",
-        "kapak": "https://aktuelstudio2.com/tr2/21140/a (1).webp",
-        "name": "Gratis",
-        "tarih": "15-30 Aralık 2026",
-        "url_01": "https://aktuelstudio2.com/tr2/21140/a (1).webp",
         "market": "Gratis"
     }
 ]
