@@ -1,5 +1,14 @@
 [
     {
+        "id": "21192",
+        "imagesize": "9",
+        "kapak": "https://aktuelstudio2.com/tr2/21192/a (1).webp",
+        "name": "Kooperatif",
+        "tarih": "18-31 Aralık 2026",
+        "url_01": "https://aktuelstudio2.com/tr2/21192/a (1).webp",
+        "market": "Kooperatif"
+    },
+    {
         "id": "21193",
         "imagesize": "5",
         "kapak": "https://aktuelstudio2.com/tr2/21193/a (1).webp",
@@ -259,14 +268,5 @@
         "tarih": "Aralık 2026\nenglishhome.com",
         "url_01": "https://aktuelstudio2.com/tr2/21153/a (1).webp",
         "market": "EnglishHome"
-    },
-    {
-        "id": "21151",
-        "imagesize": "31",
-        "kapak": "https://aktuelstudio2.com/tr2/21151/a (1).webp",
-        "name": "Çetinkaya",
-        "tarih": "15-31 Aralık 2026",
-        "url_01": "https://aktuelstudio2.com/tr2/21151/a (1).webp",
-        "market": "Çetinkaya"
     }
 ]
