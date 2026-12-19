@@ -1,5 +1,14 @@
 [
     {
+        "id": "173530",
+        "imagesize": "1",
+        "kapak": "https://aktuelstudio2.com/tr/173530/1a.jpg",
+        "name": "ŞOK",
+        "tarih": "19-25 Aralık 2026",
+        "url_01": "https://aktuelstudio2.com/tr/173530/1a.jpg",
+        "market": "ŞOK"
+    },
+    {
         "id": "173525",
         "imagesize": "1",
         "kapak": "https://aktuelstudio2.com/tr/173525/1a.jpg",
@@ -259,14 +268,5 @@
         "tarih": "17-20 Aralık 2026",
         "url_01": "https://aktuelstudio2.com/tr2/21150/a (1).webp",
         "market": "Çetinkaya"
-    },
-    {
-        "id": "173551",
-        "imagesize": "2",
-        "kapak": "https://aktuelstudio2.com/tr/173551/1a.jpg",
-        "name": "ŞOK",
-        "tarih": "19-22 Aralık 2026",
-        "url_01": "https://aktuelstudio2.com/tr/173551/1a.jpg",
-        "market": "ŞOK"
     }
 ]
