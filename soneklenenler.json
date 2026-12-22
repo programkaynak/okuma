@@ -1,5 +1,14 @@
 [
     {
+        "id": "21222",
+        "imagesize": "55",
+        "kapak": "https://aktuelstudio2.com/tr2/21222/a (1).webp",
+        "name": "Migros",
+        "tarih": "22 Aralık-11 Ocak 2027",
+        "url_01": "https://aktuelstudio2.com/tr2/21222/a (1).webp",
+        "market": "Migros"
+    },
+    {
         "id": "21217",
         "imagesize": "219",
         "kapak": "https://aktuelstudio2.com/tr2/21217/a (1).webp",
@@ -259,14 +268,5 @@
         "tarih": "19 Aralık-01 Ocak",
         "url_01": "https://aktuelstudio2.com/tr/173531/1a.jpg",
         "market": "BİM"
-    },
-    {
-        "id": "173556",
-        "imagesize": "46",
-        "kapak": "https://aktuelstudio2.com/tr/173556/1a.jpg",
-        "name": "A101",
-        "tarih": "19-25 Aralık 2026                                                  (Haftanın Yıldızları)",
-        "url_01": "https://aktuelstudio2.com/tr/173556/1a.jpg",
-        "market": "A101"
     }
 ]
