@@ -1,5 +1,14 @@
 [
     {
+        "id": "21220",
+        "imagesize": "2",
+        "kapak": "https://aktuelstudio2.com/tr2/21220/a (1).webp",
+        "name": "Hakmar",
+        "tarih": "22-28 Aralık 2026",
+        "url_01": "https://aktuelstudio2.com/tr2/21220/a (1).webp",
+        "market": "Hakmar"
+    },
+    {
         "id": "21222",
         "imagesize": "55",
         "kapak": "https://aktuelstudio2.com/tr2/21222/a (1).webp",
@@ -258,15 +267,6 @@
         "name": "BİM",
         "tarih": "19-24 Aralık 2026",
         "url_01": "https://aktuelstudio2.com/tr/173532/1a.jpg",
-        "market": "BİM"
-    },
-    {
-        "id": "173531",
-        "imagesize": "5",
-        "kapak": "https://aktuelstudio2.com/tr/173531/1a.jpg",
-        "name": "BİM",
-        "tarih": "19 Aralık-01 Ocak",
-        "url_01": "https://aktuelstudio2.com/tr/173531/1a.jpg",
         "market": "BİM"
     }
 ]
