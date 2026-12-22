@@ -1,5 +1,14 @@
 [
     {
+        "id": "21217",
+        "imagesize": "219",
+        "kapak": "https://aktuelstudio2.com/tr2/21217/a (1).webp",
+        "name": "Migros",
+        "tarih": "22 Aralık-10 Ocak 2027\n(Bölüm 2)",
+        "url_01": "https://aktuelstudio2.com/tr2/21217/a (1).webp",
+        "market": "Migros"
+    },
+    {
         "id": "21215",
         "imagesize": "39",
         "kapak": "https://aktuelstudio2.com/tr2/21215/a (1).webp",
@@ -258,15 +267,6 @@
         "name": "A101",
         "tarih": "19-25 Aralık 2026                                                  (Haftanın Yıldızları)",
         "url_01": "https://aktuelstudio2.com/tr/173556/1a.jpg",
-        "market": "A101"
-    },
-    {
-        "id": "173554",
-        "imagesize": "1",
-        "kapak": "https://aktuelstudio2.com/tr/173554/1a.jpg",
-        "name": "A101",
-        "tarih": "19-27 Aralık 2026",
-        "url_01": "https://aktuelstudio2.com/tr/173554/1a.jpg",
         "market": "A101"
     }
 ]
