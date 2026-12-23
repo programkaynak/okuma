@@ -1,5 +1,14 @@
 [
     {
+        "id": "173583",
+        "imagesize": "79",
+        "kapak": "https://aktuelstudio2.com/tr/173583/1a.jpg",
+        "name": "A101",
+        "tarih": "24-30 Aralık 2026                                                 (Detaylı Ürünler)",
+        "url_01": "https://aktuelstudio2.com/tr/173583/1a.jpg",
+        "market": "A101"
+    },
+    {
         "id": "173582",
         "imagesize": "41",
         "kapak": "https://aktuelstudio2.com/tr/173582/1a.jpg",
@@ -259,14 +268,5 @@
         "tarih": "20-31 Aralık 2026",
         "url_01": "https://aktuelstudio2.com/tr2/21206/a (1).webp",
         "market": "Gratis"
-    },
-    {
-        "id": "21210",
-        "imagesize": "1",
-        "kapak": "https://aktuelstudio2.com/tr2/21210/a (1).webp",
-        "name": "Seyhanlar",
-        "tarih": "21-27 Aralık 2026",
-        "url_01": "https://aktuelstudio2.com/tr2/21210/a (1).webp",
-        "market": "Seyhanlar"
     }
 ]
