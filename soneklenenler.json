@@ -1,5 +1,14 @@
 [
     {
+        "id": "21257",
+        "imagesize": "5",
+        "kapak": "https://aktuelstudio2.com/tr2/21257/a (1).webp",
+        "name": "HappyCenter",
+        "tarih": "23-31 Aralık 2026",
+        "url_01": "https://aktuelstudio2.com/tr2/21257/a (1).webp",
+        "market": "HappyCenter"
+    },
+    {
         "id": "21258",
         "imagesize": "2",
         "kapak": "https://aktuelstudio2.com/tr2/21258/a (1).webp",
@@ -258,15 +267,6 @@
         "name": "ŞOK",
         "tarih": "23-29 Aralık 2026",
         "url_01": "https://aktuelstudio2.com/tr/173576/1a.jpg",
-        "market": "ŞOK"
-    },
-    {
-        "id": "173575",
-        "imagesize": "2",
-        "kapak": "https://aktuelstudio2.com/tr/173575/1a.jpg",
-        "name": "ŞOK",
-        "tarih": "23-29 Aralık 2026",
-        "url_01": "https://aktuelstudio2.com/tr/173575/1a.jpg",
         "market": "ŞOK"
     }
 ]
