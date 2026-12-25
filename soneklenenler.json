@@ -1,5 +1,14 @@
 [
     {
+        "id": "173591",
+        "imagesize": "54",
+        "kapak": "https://aktuelstudio2.com/tr/173591/1a.jpg",
+        "name": "A101",
+        "tarih": "24-30 Aralık 2026                                                  (Online Özel)",
+        "url_01": "https://aktuelstudio2.com/tr/173591/1a.jpg",
+        "market": "A101"
+    },
+    {
         "id": "21252",
         "imagesize": "2",
         "kapak": "https://aktuelstudio2.com/tr2/21252/a (1).webp",
@@ -258,15 +267,6 @@
         "name": "Migros",
         "tarih": "22 Aralık-10 Ocak 2027\n(Bölüm 2)",
         "url_01": "https://aktuelstudio2.com/tr2/21217/a (1).webp",
-        "market": "Migros"
-    },
-    {
-        "id": "21215",
-        "imagesize": "39",
-        "kapak": "https://aktuelstudio2.com/tr2/21215/a (1).webp",
-        "name": "Migros",
-        "tarih": "22 Aralık-11 Ocak 2027",
-        "url_01": "https://aktuelstudio2.com/tr2/21215/a (1).webp",
         "market": "Migros"
     }
 ]
