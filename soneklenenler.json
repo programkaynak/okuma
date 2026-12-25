@@ -1,5 +1,14 @@
 [
     {
+        "id": "173596",
+        "imagesize": "3",
+        "kapak": "https://aktuelstudio2.com/tr/173596/1a.jpg",
+        "name": "ŞOK",
+        "tarih": "26 Aralık-01 Ocak",
+        "url_01": "https://aktuelstudio2.com/tr/173596/1a.jpg",
+        "market": "ŞOK"
+    },
+    {
         "id": "173590",
         "imagesize": "100",
         "kapak": "https://aktuelstudio2.com/tr/173590/1a.jpg",
@@ -258,15 +267,6 @@
         "name": "Vatan",
         "tarih": "21-28 Aralık 2026",
         "url_01": "https://aktuelstudio2.com/tr2/21228/a (1).webp",
-        "market": "Vatan"
-    },
-    {
-        "id": "21227",
-        "imagesize": "2",
-        "kapak": "https://aktuelstudio2.com/tr2/21227/a (1).webp",
-        "name": "Vatan",
-        "tarih": "21-31 Aralık 2026",
-        "url_01": "https://aktuelstudio2.com/tr2/21227/a (1).webp",
         "market": "Vatan"
     }
 ]
