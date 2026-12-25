@@ -1,5 +1,14 @@
 [
     {
+        "id": "173655",
+        "imagesize": "7",
+        "kapak": "https://aktuelstudio2.com/tr/173655/1a.jpg",
+        "name": "A101",
+        "tarih": "26 Aralık-01 Ocak (Haftanın Yıldızları)",
+        "url_01": "https://aktuelstudio2.com/tr/173655/1a.jpg",
+        "market": "A101"
+    },
+    {
         "id": "173610",
         "imagesize": "9",
         "kapak": "https://aktuelstudio2.com/tr/173610/1a.jpg",
@@ -259,14 +268,5 @@
         "tarih": "31 Aralık-06 Ocak 2026",
         "url_01": "https://aktuelstudio2.com/tr2/21258/a (1).webp",
         "market": "Hakmar"
-    },
-    {
-        "id": "21248",
-        "imagesize": "6",
-        "kapak": "https://aktuelstudio2.com/tr2/21248/a (1).webp",
-        "name": "Bizim",
-        "tarih": "23-29 Aralık 2026",
-        "url_01": "https://aktuelstudio2.com/tr2/21248/a (1).webp",
-        "market": "Bizim"
     }
 ]
