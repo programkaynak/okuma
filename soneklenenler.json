@@ -1,5 +1,14 @@
 [
     {
+        "id": "21262",
+        "imagesize": "7",
+        "kapak": "https://aktuelstudio2.com/tr2/21262/a (1).webp",
+        "name": "Onur",
+        "tarih": "24 Aralık 2026-03 Ocak 2027",
+        "url_01": "https://aktuelstudio2.com/tr2/21262/a (1).webp",
+        "market": "Onur"
+    },
+    {
         "id": "21265",
         "imagesize": "3",
         "kapak": "https://aktuelstudio2.com/tr2/21265/a (1).webp",
@@ -258,15 +267,6 @@
         "name": "A101",
         "tarih": "24-30 Aralık 2026                                                 (Detaylı Ürünler)",
         "url_01": "https://aktuelstudio2.com/tr/173582/1a.jpg",
-        "market": "A101"
-    },
-    {
-        "id": "173581",
-        "imagesize": "34",
-        "kapak": "https://aktuelstudio2.com/tr/173581/1a.jpg",
-        "name": "A101",
-        "tarih": "24-30 Aralık 2026                                                 (Detaylı Ürünler)",
-        "url_01": "https://aktuelstudio2.com/tr/173581/1a.jpg",
         "market": "A101"
     }
 ]
