@@ -1,5 +1,14 @@
 [
     {
+        "id": "173600",
+        "imagesize": "5",
+        "kapak": "https://aktuelstudio2.com/tr/173600/1a.jpg",
+        "name": "A101",
+        "tarih": "24-27 Aralık 2026                                                 (Detaylı Ürünler)",
+        "url_01": "https://aktuelstudio2.com/tr/173600/1a.jpg",
+        "market": "A101"
+    },
+    {
         "id": "21270",
         "imagesize": "1",
         "kapak": "https://aktuelstudio2.com/tr2/21270/a (1).webp",
@@ -259,14 +268,5 @@
         "tarih": "23-29 Aralık 2026",
         "url_01": "https://aktuelstudio2.com/tr2/21253/a (1).webp",
         "market": "Metro"
-    },
-    {
-        "id": "21250",
-        "imagesize": "1",
-        "kapak": "https://aktuelstudio2.com/tr2/21250/a (1).webp",
-        "name": "Kooperatif",
-        "tarih": "24-24 Aralık 2026",
-        "url_01": "https://aktuelstudio2.com/tr2/21250/a (1).webp",
-        "market": "Kooperatif"
     }
 ]
