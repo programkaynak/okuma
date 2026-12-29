@@ -1,5 +1,14 @@
 [
     {
+        "id": "173676",
+        "imagesize": "2",
+        "kapak": "https://aktuelstudio2.com/tr/173676/1a.jpg",
+        "name": "ŞOK",
+        "tarih": "30 Aralık-05 Ocak (İste Gelsin)",
+        "url_01": "https://aktuelstudio2.com/tr/173676/1a.jpg",
+        "market": "ŞOK"
+    },
+    {
         "id": "173675",
         "imagesize": "1",
         "kapak": "https://aktuelstudio2.com/tr/173675/1a.jpg",
@@ -258,15 +267,6 @@
         "name": "A101",
         "tarih": "26 Aralık-29 Ocak",
         "url_01": "https://aktuelstudio2.com/tr/173654/1a.jpg",
-        "market": "A101"
-    },
-    {
-        "id": "173642",
-        "imagesize": "1",
-        "kapak": "https://aktuelstudio2.com/tr/173642/1a.jpg",
-        "name": "A101",
-        "tarih": "26-27 Aralık 2026",
-        "url_01": "https://aktuelstudio2.com/tr/173642/1a.jpg",
         "market": "A101"
     }
 ]
