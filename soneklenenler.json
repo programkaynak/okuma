@@ -1,5 +1,14 @@
 [
     {
+        "id": "21342",
+        "imagesize": "5",
+        "kapak": "https://aktuelstudio2.com/tr2/21342/a (1).webp",
+        "name": "Carrefoursa",
+        "tarih": "30 Aralık 2026-05 Ocak 2027",
+        "url_01": "https://aktuelstudio2.com/tr2/21342/a (1).webp",
+        "market": "Carrefoursa"
+    },
+    {
         "id": "173690",
         "imagesize": "60",
         "kapak": "https://aktuelstudio2.com/tr/173690/1a.jpg",
@@ -259,14 +268,5 @@
         "tarih": "06-12 Ocak 2027                                                    (Eve Teslim)",
         "url_01": "https://aktuelstudio2.com/tr/173670/1a.jpg",
         "market": "BİM"
-    },
-    {
-        "id": "173666",
-        "imagesize": "1",
-        "kapak": "https://aktuelstudio2.com/tr/173666/1a.jpg",
-        "name": "A101",
-        "tarih": "28 Aralık-03 Ocak",
-        "url_01": "https://aktuelstudio2.com/tr/173666/1a.jpg",
-        "market": "A101"
     }
 ]
