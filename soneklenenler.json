@@ -1,5 +1,14 @@
 [
     {
+        "id": "173686",
+        "imagesize": "18",
+        "kapak": "https://aktuelstudio2.com/tr/173686/1a.jpg",
+        "name": "A101",
+        "tarih": "31 Aralık-06 Ocak (Online Özel)",
+        "url_01": "https://aktuelstudio2.com/tr/173686/1a.jpg",
+        "market": "A101"
+    },
+    {
         "id": "173685",
         "imagesize": "1",
         "kapak": "https://aktuelstudio2.com/tr/173685/1a.jpg",
@@ -258,15 +267,6 @@
         "name": "Vatan",
         "tarih": "24-31 Aralık 2026",
         "url_01": "https://aktuelstudio2.com/tr2/21297/a (1).webp",
-        "market": "Vatan"
-    },
-    {
-        "id": "21296",
-        "imagesize": "1",
-        "kapak": "https://aktuelstudio2.com/tr2/21296/a (1).webp",
-        "name": "Vatan",
-        "tarih": "25-31 Aralık 2026",
-        "url_01": "https://aktuelstudio2.com/tr2/21296/a (1).webp",
         "market": "Vatan"
     }
 ]
