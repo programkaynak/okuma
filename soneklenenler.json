@@ -1,5 +1,14 @@
 [
     {
+        "id": "173741",
+        "imagesize": "1",
+        "kapak": "https://aktuelstudio2.com/tr/173741/1a.jpg",
+        "name": "A101",
+        "tarih": "02-08 Ocak 2027",
+        "url_01": "https://aktuelstudio2.com/tr/173741/1a.jpg",
+        "market": "A101"
+    },
+    {
         "id": "173743",
         "imagesize": "1",
         "kapak": "https://aktuelstudio2.com/tr/173743/1a.jpg",
@@ -259,14 +268,5 @@
         "tarih": "31 Aralık-06 Ocak",
         "url_01": "https://aktuelstudio2.com/tr/173685/1a.jpg",
         "market": "A101"
-    },
-    {
-        "id": "21313",
-        "imagesize": "6",
-        "kapak": "https://aktuelstudio2.com/tr2/21313/a (1).webp",
-        "name": "Vatan",
-        "tarih": "28 Aralık-04 Ocak 2026",
-        "url_01": "https://aktuelstudio2.com/tr2/21313/a (1).webp",
-        "market": "Vatan"
     }
 ]
