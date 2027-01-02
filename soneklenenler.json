@@ -1,5 +1,14 @@
 [
     {
+        "id": "21373",
+        "imagesize": "1",
+        "kapak": "https://aktuelstudio2.com/tr2/21373/a (1).webp",
+        "name": "EnglishHome",
+        "tarih": "Ocak 2027\nenglishhome.com",
+        "url_01": "https://aktuelstudio2.com/tr2/21373/a (1).webp",
+        "market": "EnglishHome"
+    },
+    {
         "id": "21372",
         "imagesize": "1",
         "kapak": "https://aktuelstudio2.com/tr2/21372/a (1).png",
@@ -258,15 +267,6 @@
         "name": "Metro",
         "tarih": "29 Aralık 2026-11 Ocak 2027",
         "url_01": "https://aktuelstudio2.com/tr2/21341/a (1).webp",
-        "market": "Metro"
-    },
-    {
-        "id": "21340",
-        "imagesize": "7",
-        "kapak": "https://aktuelstudio2.com/tr2/21340/a (1).webp",
-        "name": "Metro",
-        "tarih": "30 Aralık 2026-05 Ocak 2027",
-        "url_01": "https://aktuelstudio2.com/tr2/21340/a (1).webp",
         "market": "Metro"
     }
 ]
