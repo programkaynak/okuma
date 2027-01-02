@@ -1,5 +1,14 @@
 [
     {
+        "id": "21378",
+        "imagesize": "1",
+        "kapak": "https://aktuelstudio2.com/tr2/21378/a (1).webp",
+        "name": "EnglishHome",
+        "tarih": "Ocak 2027\nenglishhome.com",
+        "url_01": "https://aktuelstudio2.com/tr2/21378/a (1).webp",
+        "market": "EnglishHome"
+    },
+    {
         "id": "21377",
         "imagesize": "1",
         "kapak": "https://aktuelstudio2.com/tr2/21377/a (1).webp",
@@ -258,15 +267,6 @@
         "name": "BİM",
         "tarih": "01-04 Ocak 2027                                                 (Detaylı Ürünler)",
         "url_01": "https://aktuelstudio2.com/tr/173692/1a.jpg",
-        "market": "BİM"
-    },
-    {
-        "id": "173691",
-        "imagesize": "18",
-        "kapak": "https://aktuelstudio2.com/tr/173691/1a.jpg",
-        "name": "BİM",
-        "tarih": "01-04 Ocak 2027                                                 (Detaylı Ürünler)",
-        "url_01": "https://aktuelstudio2.com/tr/173691/1a.jpg",
         "market": "BİM"
     }
 ]
